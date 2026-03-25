@@ -1,0 +1,558 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../..">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>树莓派 - Lw的知识库</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#yolov8hailo8hef" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Lw的知识库" class="md-header__button md-logo" aria-label="Lw的知识库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Lw的知识库
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              树莓派
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Lw的知识库" class="md-nav__button md-logo" aria-label="Lw的知识库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Lw的知识库
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02_嵌入式开发
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    02_嵌入式开发
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    树莓派
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="yolov8hailo8hef">YOLOv8模型转Hailo8可部署HEF文件 完整部署手册</h1>
+<p><strong>文档用途</strong>：解决YOLOv8模型转换Hailo8格式时的各类报错，实现大模型轻量化压缩，最终生成Hailo8硬件可直接部署的HEF文件</p>
+<p><strong>适配环境</strong>：Hailo DFC 3.33.0、Ultralytics YOLOv8、Linux/WSL2系统</p>
+<p><strong>核心解决问题</strong>：Agent infeasible资源分配失败、算子不支持、参数报错、模型过大无法编译</p>
+<hr />
+<h1 id="_1">一、核心前置说明</h1>
+<ol>
+<li>
+<p><strong>Hailo8硬件限制</strong>：属于边缘NPU，算力和内存有限，仅支持YOLOv8n(nano)超轻量模型结构，原生YOLOv8m/l/x大模型直接转换必然失败</p>
+</li>
+<li>
+<p><strong>轻量化逻辑</strong>：保留自身训练权重，将模型迁移至YOLOv8n最小结构，配合320×320低分辨率，适配硬件资源</p>
+</li>
+<li>
+<p><strong>标准流程</strong>：模型轻量化导出ONNX → Hailo模型解析 → 量化优化 → 编译生成HEF</p>
+</li>
+</ol>
+<h1 id="_2">二、前置准备</h1>
+<ol>
+<li>
+<p>准备训练完成的YOLOv8权重文件：<code>best.pt</code></p>
+</li>
+<li>
+<p>将<code>best.pt</code>放入单独工作目录，全程在该目录执行命令</p>
+</li>
+<li>
+<p>已配置好YOLO运行环境、Hailo DFC 3.33.0工具链及虚拟环境</p>
+</li>
+</ol>
+<h1 id="_3">三、完整实操步骤（逐行执行）</h1>
+<h2 id="1onnx">步骤1：模型轻量化导出ONNX（核心步骤，解决模型过大问题）</h2>
+<p>在工作目录新建 <code>export.py</code> 文件，复制以下代码，实现大权重迁移至YOLOv8n轻量结构：</p>
+<pre><code class="language-python">from ultralytics import YOLO
+
+# 加载Hailo8专属的YOLOv8n最小模型结构
+model = YOLO(&quot;yolov8n.yaml&quot;)
+# 加载自身训练好的权重文件
+model.load(&quot;best.pt&quot;)
+# 导出适配Hailo的ONNX模型，无冗余算子
+model.export(
+    format=&quot;onnx&quot;,
+    imgsz=320,      # 降低分辨率，大幅减少硬件内存占用，必设
+    simplify=True,  # 简化模型结构，移除Hailo不支持的冗余算子
+    batch=1         # 单批次推理，适配边缘硬件部署
+)
+
+</code></pre>
+<p>执行导出命令：</p>
+<pre><code class="language-bash">python export.py
+
+</code></pre>
+<p>✅ 输出结果：<code>best.onnx</code>（轻量化后的模型文件）</p>
+<h2 id="2hailo">步骤2：Hailo模型解析（截断不支持算子）</h2>
+<pre><code class="language-bash">hailo parser onnx best.onnx --hw-arch hailo8 --end-node-names /model.22/Sigmoid /model.22/Concat
+
+</code></pre>
+<p>✅ 输出结果：<code>best.har</code>（Hailo中间格式模型）</p>
+<h2 id="3hailo8">步骤3：模型量化优化（Hailo8硬件强制要求）</h2>
+<pre><code class="language-bash">hailo optimize best.har --hw-arch hailo8 --use-random-calib-set
+
+</code></pre>
+<p>✅ 输出结果：<code>best_optimized.har</code>（量化后的模型，适配硬件推理）</p>
+<h2 id="4hef">步骤4：编译生成最终HEF部署文件</h2>
+<pre><code class="language-bash">hailo compiler best_optimized.har --hw-arch hailo8
+
+</code></pre>
+<p>✅ 最终输出：<code>best_optimized.hef</code>（Hailo8硬件可直接部署运行）</p>
+<h1 id="_4">四、一键执行命令汇总</h1>
+<p>提前建好<code>export.py</code>后，直接复制以下命令批量执行：</p>
+<pre><code class="language-bash"># 1. 导出轻量化ONNX模型
+python export.py
+
+# 2. 解析模型生成HAR格式
+hailo parser onnx best.onnx --hw-arch hailo8 --end-node-names /model.22/Sigmoid /model.22/Concat
+
+# 3. 量化优化模型
+hailo optimize best.har --hw-arch hailo8 --use-random-calib-set
+
+# 4. 编译生成HEF部署文件
+hailo compiler best_optimized.har --hw-arch hailo8
+
+</code></pre>
+<h1 id="_5">五、输出文件说明</h1>
+<table>
+<thead>
+<tr>
+<th>文件名称</th>
+<th>文件用途</th>
+<th>是否可删除</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>best.onnx</td>
+<td>轻量化YOLOv8n结构模型</td>
+<td>保留，用于后续重新编译</td>
+</tr>
+<tr>
+<td>best.har</td>
+<td>Hailo解析中间临时文件</td>
+<td>编译完成后可删除</td>
+</tr>
+<tr>
+<td>best_optimized.har</td>
+<td>量化后的Hailo专用模型</td>
+<td>编译完成后可删除</td>
+</tr>
+<tr>
+<td>best_optimized.hef</td>
+<td>Hailo8最终部署文件（核心成果）</td>
+<td>必须保留，用于硬件部署</td>
+</tr>
+<tr>
+<td># 六、正常日志说明（非报错，无需处理）</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>执行过程中出现以下日志，属于Hailo工具自动优化提示，完全不影响模型精度和部署：</p>
+<ul>
+<li>
+<p><code>[info] No Hailo PCIe device was found</code>：解析/编译无需连接真实硬件，CPU可完成</p>
+</li>
+<li>
+<p><code>[warning] DEPRECATION WARNING</code>：旧版工具兼容提示，忽略即可</p>
+</li>
+<li>
+<p><code>[info] No shifts available for layer... using max shift instead</code>：量化自动优化取值，无精度影响</p>
+</li>
+</ul>
+<h1 id="qa">七、Q&amp;A 常见问题及解决办法</h1>
+<h3 id="q1hailo-parser-unrecognized-arguments-o-besthar-output-besthar">Q1：执行hailo parser命令，报错 unrecognized arguments: -o best.har/--output best.har</h3>
+<p><strong>问题原因</strong>：Hailo 3.x版本不支持-o/--output参数，旧版工具会自动生成HAR文件，无需手动指定输出路径</p>
+<p><strong>解决办法</strong>：删除命令中的-o/--output相关参数，使用文档内标准解析命令</p>
+<h3 id="q2-model22sigmoidmodel22concat">Q2：解析失败，提示推荐节点名 /model.22/Sigmoid、/model.22/Concat</h3>
+<p><strong>问题原因</strong>：模型尾部DFL/Reshape算子Hailo不支持，需要截断模型到推荐节点</p>
+<p><strong>解决办法</strong>：命令中添加--end-node-names参数，指定推荐的两个节点，直接复用文档内解析命令</p>
+<h3 id="q3hailo-optimize-calib-set-path-use-random-calib-set">Q3：执行hailo optimize报错，提示需要--calib-set-path/--use-random-calib-set</h3>
+<p><strong>问题原因</strong>：Hailo量化必须指定校准数据，无真实数据集时需用随机数据校准</p>
+<p><strong>解决办法</strong>：命令中添加--use-random-calib-set参数，使用随机校准数据快速量化</p>
+<h3 id="q4-mapping-failed-agent-infeasible-concat14">Q4：编译报错 Mapping Failed / Agent infeasible / concat14 分配失败</h3>
+<p><strong>问题原因</strong>：模型结构过大（YOLOv8m/l/x）、分辨率640×640，Hailo8硬件资源不足，无法分配算力</p>
+<p><strong>解决办法</strong>：按文档步骤，将模型迁移至YOLOv8n结构，分辨率改为320×320，严禁使用大模型直接编译</p>
+<h3 id="q5imgsz640320onnx">Q5：将imgsz从640改为320后，ONNX文件大小几乎没变化</h3>
+<p><strong>问题原因</strong>：修改分辨率缩小的是模型运行时内存占用，而非模型权重体积，文件大小不变属于正常现象</p>
+<p><strong>解决办法</strong>：无需在意文件体积，运行时内存降低即可解决硬件资源不足问题，继续后续流程</p>
+<h3 id="q6-model-requires-quantized-weights">Q6：编译报错 Model requires quantized weights，提示未量化</h3>
+<p><strong>问题原因</strong>：Hailo8仅支持INT8量化模型，未量化的浮点模型无法编译</p>
+<p><strong>解决办法</strong>：必须执行hailo optimize量化步骤，再编译量化后的HAR文件</p>
+<h1 id="_6">八、注意事项</h1>
+<ol>
+<li>严禁直接使用YOLOv8m/l/x大模型转换，仅支持YOLOv8n轻量结构</li>
+<li>本流程仅适配Hailo DFC 3.x版本，不兼容Hailo 4.x新版工具</li>
+<li>模型轻量化必须通过yolov8n.yaml加载权重实现，无其他简易替代方案</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
