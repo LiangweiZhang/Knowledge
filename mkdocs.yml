@@ -1,0 +1,8 @@
+site_name: Lw的知识库
+theme:
+  name: material  # 技术进步
+
+nav:
+  - 首页: index.md
+  - 02_嵌入式开发:
+    - 树莓派: 02_嵌入式开发/1.1_树莓派/YOLOv8模型转Hailo8可部署HEF文件 完整部署手册.md
